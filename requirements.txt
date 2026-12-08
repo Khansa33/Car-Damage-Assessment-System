@@ -1,0 +1,48 @@
+# ── Deep Learning ────────────────────────────────────────────────────────────
+# Replaces: standalone `keras` (abandoned) + TensorFlow 1.x (EOL)
+# tensorflow 2.15+ ships tf.keras which is the current Keras 2 API.
+# For Python 3.12+, use tensorflow>=2.16 which includes keras 3 compatibility.
+tensorflow>=2.16.0
+
+# ── Web Framework ────────────────────────────────────────────────────────────
+# Retained: Flask (still the right tool for this project size)
+flask>=3.0.0
+flask-cors>=4.0.0
+werkzeug>=3.0.0
+
+# ── Image Processing ─────────────────────────────────────────────────────────
+# Retained: Pillow (replaces direct PIL usage; adds modern format support)
+Pillow>=10.2.0
+
+# ── HTTP Client ──────────────────────────────────────────────────────────────
+# Replaces: urllib.request.urlretrieve (no timeout, no error handling)
+# requests provides timeouts, redirects, and proper error codes.
+requests>=2.31.0
+
+# ── Scientific Computing ─────────────────────────────────────────────────────
+# Retained: numpy and scikit-learn (both actively maintained)
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# ── Data & Visualization ─────────────────────────────────────────────────────
+# Retained: pandas, matplotlib, seaborn (all actively maintained)
+pandas>=2.2.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# ── Configuration & Environment ──────────────────────────────────────────────
+# New: replaces hardcoded paths and hyperparameters in notebooks
+python-dotenv>=1.0.0
+
+# ── Logging ──────────────────────────────────────────────────────────────────
+# New: structured JSON logging (replaces print() statements)
+structlog>=24.1.0
+
+# ── File Storage ─────────────────────────────────────────────────────────────
+# Retained: h5py (still used by Keras for .h5 model weights)
+h5py>=3.10.0
+
+# ── Testing ──────────────────────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-flask>=1.3.0
+pytest-cov>=4.1.0

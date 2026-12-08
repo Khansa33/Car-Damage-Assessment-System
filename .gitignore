@@ -1,0 +1,47 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Model weights and datasets (too large for git)
+data/models/
+data/pipe1/
+data/pipe2/
+data/pipe3_loc/
+data/pipe3_sev/
+*.h5
+*.npy
+*.pkl
+
+# Uploads
+static/uploads/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training plots
+scripts/*.png
+data/*.png

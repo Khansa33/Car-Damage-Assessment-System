@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "car-damage-assessment"
+version = "2.0.0"
+description = "Automated Car Damage Assessment using Deep Learning (Modernized)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[project.scripts]
+build-cat-list = "scripts.build_cat_list:main"
+train-pipe2    = "scripts.train_pipe2:main"
+train-pipe3loc = "scripts.train_pipe3_loc:main"
+train-pipe3sev = "scripts.train_pipe3_sev:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
